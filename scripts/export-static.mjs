@@ -9,7 +9,7 @@ const projectRoot = path.resolve(
 const outputRoot = path.join(projectRoot, "docs");
 const clientRoot = path.join(projectRoot, "dist", "client");
 const basePath = "/satisfy-support";
-const publicOrigin = "https://jacobberko.github.io";
+const publicOrigin = "https://jacobberko.com";
 const publicBase = `${publicOrigin}${basePath}`;
 
 const workerUrl = new URL("../dist/server/index.js", import.meta.url);
